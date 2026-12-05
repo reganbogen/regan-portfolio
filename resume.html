@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Regan Heckscher | Résumé</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    @page{size:letter;margin:0.42in 0.5in}
+    *{box-sizing:border-box}
+    body{margin:0;color:#16181d;font:9.1pt/1.3 Inter,Helvetica,Arial,sans-serif}
+    .bar{height:3px;background:linear-gradient(90deg,#c8402e 4%,#d9702a 20%,#e2a43c 38%,#5f9a6e 56%,#4a82b8 74%,#8a64c4 92%);margin-bottom:12px}
+    h1{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:23pt;margin:0;line-height:1.05}
+    .role{color:#1f5f5b;font-weight:600;letter-spacing:.4px;text-transform:uppercase;font-size:9.4pt;margin-top:3px}
+    .contact{margin-top:5px;color:#5b616e;font-size:9pt}
+    .contact a{color:#1f5f5b;text-decoration:none}
+    .summary{margin:7px 0 0;font-size:9.6pt}
+    h2{font-size:8.6pt;font-weight:600;letter-spacing:1.4px;text-transform:uppercase;color:#1f5f5b;
+      border-bottom:1px solid #d9d5cc;padding-bottom:2px;margin:10px 0 5px}
+    .item{margin:0 0 4px}
+    .head{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+    .head b{font-weight:600}
+    .head .org{color:#5b616e;font-weight:400}
+    .when{color:#5b616e;white-space:nowrap;font-size:9pt}
+    ul{margin:2px 0 0 15px;padding:0}
+    li{margin:1px 0}
+    .skills{display:grid;grid-template-columns:118px 1fr;gap:2px 10px}
+    .skills b{font-weight:600}
+    .tools{color:#5b616e}
+  </style>
+</head>
+<body>
+  <div class="bar"></div>
+  <h1>Regan Heckscher</h1>
+  <div class="role">AI Automation &amp; Internal Systems Engineer</div>
+  <div class="contact">
+    <a href="mailto:rheckscher@gmail.com">rheckscher@gmail.com</a> ·
+    <a href="https://reganbogen.github.io/regan-portfolio/">reganbogen.github.io/regan-portfolio</a> ·
+    <a href="https://github.com/reganbogen">github.com/reganbogen</a> ·
+    Louisville, KY · Remote (US Eastern)
+  </div>
+  <p class="summary">I build internal tools, AI agents and integrations for operations teams, and I work closely with the people who use them. Background in cloud security, and before tech, nonprofit program administration and social work.</p>
+
+  <h2>Experience</h2>
+  <div class="item">
+    <div class="head"><span><b>AI &amp; Internal Systems Engineer (contract)</b> <span class="org">· IMXP, international experiential events</span></span><span class="when">2025 – present</span></div>
+    <ul>
+      <li>Only in-house engineer across four international events: designed, built and run the internal platforms, AI agents, integrations and websites the company operates on.</li>
+      <li><b>Operations headquarters:</b> built from scratch the company's home base for sales, rooming, deals and marketing. Syncs every sale and guest from the ticketing platform every 15 minutes and enforces one shared inventory across 4 events. Custom group deals went from a personal email to a dedicated proposal page with its own checkout. <span class="tools">Next.js, TypeScript, Supabase, Postgres, Vercel, Claude</span></li>
+      <li><b>AI support desk:</b> an email agent that answers everything it can within set guidelines, fact-checked against a knowledge base rebuilt nightly from the live checkout. It flags anything outside them to a person, who can hand the thread back. <span class="tools">Python, Claude, Gmail API, Cloud Run</span></li>
+      <li><b>Major Tom, an AI program manager:</b> a Slack agent that keeps Notion tasks and sprints current. It posts daily sprint priorities, reads team updates, marks finished work done, and takes plain-language task requests, confirming before it writes. <span class="tools">Python, Claude, Cloud Functions, Slack and Notion APIs, GitHub Actions</span></li>
+      <li><b>Lineup sync:</b> the lineup manager edits a Google Sheet and publishes to the festival website with one button; a cloud function validates the data first. Updates became self-serve. <span class="tools">Apps Script, Cloud Functions, Framer CMS API</span></li>
+      <li>Run the event platform, cloud and SaaS stack for four events: ticketing, forms, accommodations, email, payments, analytics and conversion tracking.</li>
+    </ul>
+  </div>
+  <div class="item">
+    <div class="head"><span><b>Cloud Security Engineer</b> <span class="org">· Latacora</span></span><span class="when">2021 – 2022</span></div>
+    <ul>
+      <li>Audited client cloud environments, identified vulnerabilities, and wrote security guidelines and remediation plans, with documentation for compliance and client reporting.</li>
+    </ul>
+  </div>
+  <div class="item">
+    <div class="head"><span><b>Web Developer &amp; Digital Coordinator</b> <span class="org">· Freelance</span></span><span class="when">2016 – present</span></div>
+    <ul>
+      <li>Design, build, host and maintain sites for nonprofits, artists and small businesses, including futurekillermusic.com, thefleaoffmarket.org and liberosis.org: SEO, email campaigns, form-to-sheet automation and support.</li>
+    </ul>
+  </div>
+  <div class="item">
+    <div class="head"><span><b>Before tech</b> <span class="org">· nonprofits, social services, small business</span></span><span class="when">2010 – 2023</span></div>
+    <ul>
+      <li>Sole administrator of a federal refugee assistance program ranked among the top ten in the country; matched $166,000+ in federal funding through community support.</li>
+      <li>Secured $20,000+ in new arts funding for a nonprofit, 25% of its annual budget. Cut regional foster placement disruptions 30%; supervised 13 staff in transitional mental health housing.</li>
+      <li>Built operating systems for a retail store, a custom e-commerce print shop (printing efficiency up 20%) and a retreat property's bookings. Also AI data annotation for RLHF (2023 – 2025).</li>
+    </ul>
+  </div>
+
+  <h2>Skills</h2>
+  <div class="skills">
+    <b>AI &amp; automation</b><span>LLM agents and integrations with Claude, MCP connectors, workflow automation, knowledge-base design, AI-assisted development</span>
+    <b>Languages</b><span>Python, JavaScript, TypeScript, HTML, CSS, SQL, Google Apps Script, Next.js, React, FastAPI</span>
+    <b>Cloud</b><span>Google Cloud (Functions, Run, Scheduler, IAM), Cloudflare, Vercel, Supabase, GitHub Actions, Docker</span>
+    <b>Integrations</b><span>Google Workspace APIs, Slack, Notion, Airtable, Twilio, Customer.io, Postmark, Mailchimp, Meta Conversions API</span>
+    <b>Websites</b><span>From scratch, Framer, Squarespace, WordPress, Lovable; SEO, GA4, Search Console, conversion tracking</span>
+    <b>Office &amp; operations</b><span>Microsoft Office, Google Workspace, advanced spreadsheets, budgets, grant reporting, compliance, training non-technical teams</span>
+  </div>
+
+  <h2>Education</h2>
+  <div class="head"><span><b>B.S. Social Work, Cum Laude</b> <span class="org">· University of Louisville</span></span><span class="when">2010</span></div>
+  <div class="head"><span><b>Full-Stack JavaScript &amp; Front-End Development</b> <span class="org">· Code Louisville</span></span><span class="when">2016</span></div>
+</body>
+</html>
